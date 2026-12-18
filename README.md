@@ -1,3 +1,4 @@
+# 上游 dan-any 已经更新至v3，已在主仓库实现了包含该插件相似功能的插件，不再分包
 # @dan-uni/dan-any-plugin-detaolu
 
 `@dan-uni/dan-any-plugin-detaolu` 基于 `pakku.js` 的思路实现了一套弹幕去重 / 反套路（反“taolu”）合并插件，用于在 `dan-any` 数据流中把相似或重复的弹幕聚合为代表弹幕。
